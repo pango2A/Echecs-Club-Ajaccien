@@ -1,6 +1,14 @@
 [
   {
-    "date": "2026-09-04",
+    "date": "2026-10-17",
+    "dateFin": "2026-10-19",
+    "titre": "Open d'Automne",
+    "description": "Du 17 au 19 octobre, l’Échecs Club Ajaccien vous donne rendez-vous pour trois jours de compétition, de convivialité et de passion autour de l’échiquier à l’occasion de la 5e édition de son Open d’automne.",
+    "image": "/images/Event_Temporaire/Open-Automne1.jpg",
+    "lien": "/evenements/Open-Automne.html"
+  },
+  {
+    "date": "2026-10-02",
     "titre": "Blitz Mensuel",
     "description": "Venez nombreux participer à notre tournoi Blitz Mensuel ! Un tournoi rapide et convivial, ouvert à tous les niveaux.",
     "image": "/images/Actu/blitz-mensuel-2026.jpg",
@@ -26,20 +34,6 @@
     "description": "Le samedi 26 septembre 2026, jouez pour la bonne cause ! Le 6ᵉ Tournoi ECA-INSEME vous attend à Ajaccio : 9 rondes en 5 min + 3 sec, 100 % au profit de l'association INSEME. Inscrivez-vous dès maintenant !",
     "image": "/images/Event_Temporaire/Tournoi-Inseme.jpg",
     "lien": "/evenements/Tournoi-Inseme-2026.html"
-  },
-  {
-    "date": "2026-09-12",
-    "titre": "Associ in Festa",
-    "description": "L'Échecs Club Ajaccien vous donnent rendez-vous au Casone pour une belle journée de rencontres, de découvertes et de parties d’échecs !",
-    "image": "/images/Event_Temporaire/Associ-in-festa.jpg",
-    "lien": "/evenements/Associ-in-festa-2026.html"
-  },
-  {
-    "date": "2026-11-22",
-    "titre": "Coupe Parité",
-    "description": "Une compétition où la mixité est à l’honneur : rendez-vous à Corte le 22 novembre pour la phase interdépartementale de la Coupe de la Parité !",
-    "image": "/images/Event_Temporaire/Coupe-Parite-2026.jpg",
-    "lien": "/evenements/Coupe-Parite-2026.html"
   },
   {
     "date": "2027-01-10",
