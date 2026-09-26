@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-09-26",
+    "titre": "Tournoi Inseme",
+    "description": "Le samedi 26 septembre 2026, c'est le grand retour du tournoi d'Inseme ! Avec près de 40 participants, cette 6eme édition à été un succès !",
+    "image": "/images/Actu/Inseme-2026.jpg",
+    "lien": "/actualitees/Tournoi-Inseme-2026.html"
+  },
+  {
+    "date": "2026-09-04",
+    "titre": "Blitz Mensuel",
+    "description": "Venez nombreux participer à notre tournoi Blitz Mensuel ! Un tournoi rapide et convivial, ouvert à tous les niveaux.",
+    "image": "/images/Actu/blitz-mensuel-2026.jpg",
+    "lien": "/actualitees/Blitz-Mensuel-2026.html"
+  },
+  {
     "date": "2026-09-01",
     "titre": "Rentrée 2026",
     "description": "Découvrez les horaires, les cours et les activités proposés par le Club d'Échecs d'Ajaccio pour la saison. Ouvert à tous, du joueur débutant au compétiteur confirmé, le club propose une offre complète d'apprentissage, de perfectionnement et de jeu libre dans une ambiance conviviale.",
