@@ -3,6 +3,17 @@
     "year": "2026",
     "events": [
       {
+        "title": "Open Automne 2026",
+        "date": "19 Octobre 2026",
+        "description": "Le 5ᵉ Open d’automne d’Aiacciu a une nouvelle fois tenu toutes ses promesses, avec trois jours de compétition, de belles performances échiquéennes et une ambiance conviviale, couronnés par la victoire de Matteo Ratier-Fontana.",
+        "images": [
+          "images/Actu/Open-Automne-2026.jpg",
+          "images/Tournoi_2026/Open-Automne/PodiumU14.jpg",
+          "images/Tournoi_2026/Open-Automne/Podium.jpg",
+          "images/Tournoi_2026/Open-Automne/Belotte.jpg"
+        ]
+      },
+      {
         "title": "Tournoi Scolaire 2026",
         "date": "28 Mai 2026",
         "description": "Le championnat scolaire d’échecs d’Ajaccio a une nouvelle fois rassemblé plusieurs centaines d’élèves au Palais des Congrès pour une journée exceptionnelle placée sous le signe du partage, de la réflexion et de la convivialité.",

@@ -1,23 +1,23 @@
 [
   {
-    "date": "2026-10-17",
-    "dateFin": "2026-10-19",
-    "titre": "Open d'Automne",
-    "description": "Du 17 au 19 octobre, l’Échecs Club Ajaccien vous donne rendez-vous pour trois jours de compétition, de convivialité et de passion autour de l’échiquier à l’occasion de la 5e édition de son Open d’automne.",
-    "image": "/images/Event_Temporaire/Open-Automne1.jpg",
-    "lien": "/evenements/Open-Automne.html"
+    "date": "2026-11-20",
+    "dateFin": "2026-11-21",
+    "titre": "Tournoi Rapide",
+    "description": "L’Échecs Club Ajaccien vous donne rendez-vous les 20 et 21 novembre pour son tournoi rapide homologué FIDE : sept rondes en cadence 15 min + 3 secondes, deux soirées de compétition et de convivialité au programme !",
+    "image": "/images/Event_Temporaire/Tournois-rapide.jpeg",
+    "lien": "/evenements/Tournoi-Rapide.html"
   },
   {
-    "date": "2026-10-02",
+    "date": "2026-12-04",
     "titre": "Blitz Mensuel",
     "description": "Venez nombreux participer à notre tournoi Blitz Mensuel ! Un tournoi rapide et convivial, ouvert à tous les niveaux.",
     "image": "/images/Actu/blitz-mensuel-2026.jpg",
     "lien": "/actualitees/Blitz-Mensuel-2026.html"
   },
   {
-    "date": "2026-10-20",
+    "date": "2026-11-17",
     "titre": "Tournoi Lichess Mensuel",
-    "description": "Mardi 20 octobre à 20h, les Corses se retrouvent sur Lichess ! Tournoi 3+2 réservé aux licenciés. Rejoignez l'équipe I Scacchi Aiaccini et venez défendre vos couleurs en ligne !",
+    "description": "Mardi 17 novembre à 20h, les Corses se retrouvent sur Lichess ! Tournoi 3+2 réservé aux licenciés. Rejoignez l'équipe I Scacchi Aiaccini et venez défendre vos couleurs en ligne !",
     "image": "/images/Event_Temporaire/Tournoi-Lichess.jpg",
     "lien": "/evenements/Tournoi-Lichess-2026.html"
   },
