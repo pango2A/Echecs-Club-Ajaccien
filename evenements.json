@@ -1,11 +1,11 @@
 [
   {
-    "date": "2026-11-20",
-    "dateFin": "2026-11-21",
-    "titre": "Tournoi Rapide",
-    "description": "L’Échecs Club Ajaccien vous donne rendez-vous les 20 et 21 novembre pour son tournoi rapide homologué FIDE : sept rondes en cadence 15 min + 3 secondes, deux soirées de compétition et de convivialité au programme !",
-    "image": "/images/Event_Temporaire/Tournois-rapide.jpeg",
-    "lien": "/evenements/Tournoi-Rapide.html"
+    "date": "2027-01-30",
+    "dateFin": "2027-01-31",
+    "titre": "Qualificatif Jeune",
+    "description": "Les jeunes joueurs d'échecs d'Ajaccio et de sa région ont rendez-vous les 30 et 31 janvier 2027 à l'Échecs Club Ajaccien pour le qualificatif du Championnat de Corse des jeunes ! Deux journées de compétition, réparties par catégories d'âge, avec à la clé des places qualificatives pour la grande échéance régionale. Une belle occasion pour nos jeunes talents de se mesurer aux meilleurs et de défendre leurs chances devant l'échiquier !",
+    "image": "/images/Event_Temporaire/Qualif-Jeune.jpg",
+    "lien": "/evenements/Qualif-Jeune-2027.html"
   },
   {
     "date": "2026-12-04",
@@ -15,9 +15,9 @@
     "lien": "/actualitees/Blitz-Mensuel-2026.html"
   },
   {
-    "date": "2026-11-17",
+    "date": "2026-12-15",
     "titre": "Tournoi Lichess Mensuel",
-    "description": "Mardi 17 novembre à 20h, les Corses se retrouvent sur Lichess ! Tournoi 3+2 réservé aux licenciés. Rejoignez l'équipe I Scacchi Aiaccini et venez défendre vos couleurs en ligne !",
+    "description": "Mardi 15 décembre à 20h, les Corses se retrouvent sur Lichess ! Tournoi 3+2 réservé aux licenciés. Rejoignez l'équipe I Scacchi Aiaccini et venez défendre vos couleurs en ligne !",
     "image": "/images/Event_Temporaire/Tournoi-Lichess.jpg",
     "lien": "/evenements/Tournoi-Lichess-2026.html"
   },
